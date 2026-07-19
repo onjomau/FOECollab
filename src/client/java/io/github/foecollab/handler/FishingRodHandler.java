@@ -114,19 +114,20 @@ public class FishingRodHandler {
                 this.isWrongLure = false;
             }
 
-            if(this.fishingRod.reel != null && this.fishingRod.reel.water != Constant.GLOBAL_WATER) {
+            // new rod parts means anywhere rods dont properly get their tag
+            if(this.fishingRod.reel != null && this.fishingRod.reel.water != Constant.DEFAULT) {
                 this.isWrongReel = this.fishingRod.reel.water != LocationInfo.valueOfId(BossBarHandler.instance().currentLocation.ID).WATER;
             } else {
                 this.isWrongReel = false;
             }
 
-            if(this.fishingRod.pole != null && this.fishingRod.pole.water != Constant.GLOBAL_WATER) {
+            if(this.fishingRod.pole != null && this.fishingRod.pole.water != Constant.DEFAULT) {
                 this.isWrongPole = this.fishingRod.pole.water != LocationInfo.valueOfId(BossBarHandler.instance().currentLocation.ID).WATER;
             } else {
                 this.isWrongPole = false;
             }
 
-            if(this.fishingRod.line != null && this.fishingRod.line.water != Constant.GLOBAL_WATER) {
+            if(this.fishingRod.line != null && this.fishingRod.line.water != Constant.DEFAULT) {
                 this.isWrongLine = this.fishingRod.line.water != LocationInfo.valueOfId(BossBarHandler.instance().currentLocation.ID).WATER;
             } else {
                 this.isWrongLine = false;
